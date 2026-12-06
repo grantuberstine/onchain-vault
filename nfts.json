@@ -4,11 +4,11 @@
     "0x28f6acf1de13ccd96d5b01a1aaf9716f6c7be644"
   ],
   "totalCount": 79,
-  "featuredCount": 17,
+  "featuredCount": 19,
   "collections": [
     {
       "name": "Good Vibes Club",
-      "count": 39
+      "count": 37
     },
     {
       "name": "Crazy Lizard Army",
@@ -17,6 +17,10 @@
     {
       "name": "Pudgy Penguins",
       "count": 5
+    },
+    {
+      "name": "Chimpers",
+      "count": 3
     },
     {
       "name": "KILLABEARS",
@@ -40,10 +44,6 @@
     },
     {
       "name": "Bored Ape Yacht Club",
-      "count": 1
-    },
-    {
-      "name": "Chimpers",
       "count": 1
     },
     {
@@ -127,6 +127,38 @@
       "tokenType": "ERC721",
       "featured": true,
       "openSeaUrl": "https://opensea.io/assets/ethereum/0x307AF7d28AfEE82092aA95D35644898311CA5360/3088"
+    },
+    {
+      "id": "0x307af7d28afee82092aa95d35644898311ca5360_3361",
+      "wallet": "0x28f6acf1de13ccd96d5b01a1aaf9716f6c7be644",
+      "walletShort": "0x28f6…e644",
+      "name": "Kannagi",
+      "collection": "Chimpers",
+      "collectionSlug": "chimpersnft",
+      "contract": "0x307AF7d28AfEE82092aA95D35644898311CA5360",
+      "tokenId": "3361",
+      "image": "images/0x307af7d28afee82092aa95d35644898311ca5360_3361.png",
+      "thumb": "images/thumb/0x307af7d28afee82092aa95d35644898311ca5360_3361.jpg",
+      "description": "The Heart of the Forest has a saying: 'A hungry eye sees a feast in every root.' For Kannagi, this proved disastrously true. They arrived with special eyewear meant to spot hidden gems, and within an hour, it lit up, revealing a network of faintly glowing tubers beneath the amber leaves. 'Riches!' they thought, digging one up. Before a price could be offered, a cheerful local snatched it, declared",
+      "tokenType": "ERC721",
+      "featured": true,
+      "openSeaUrl": "https://opensea.io/assets/ethereum/0x307AF7d28AfEE82092aA95D35644898311CA5360/3361"
+    },
+    {
+      "id": "0x307af7d28afee82092aa95d35644898311ca5360_4136",
+      "wallet": "0x28f6acf1de13ccd96d5b01a1aaf9716f6c7be644",
+      "walletShort": "0x28f6…e644",
+      "name": "Magohachirou",
+      "collection": "Chimpers",
+      "collectionSlug": "chimpersnft",
+      "contract": "0x307AF7d28AfEE82092aA95D35644898311CA5360",
+      "tokenId": "4136",
+      "image": "images/0x307af7d28afee82092aa95d35644898311ca5360_4136.png",
+      "thumb": "images/thumb/0x307af7d28afee82092aa95d35644898311ca5360_4136.jpg",
+      "description": "Every morning, before the bamboo-lined streets of The Great Panda City fill with chatter, Magohachirou polishes their katana. It is the only item in their stall not for sale, a mirror-bright reminder of a life they abandoned. They once walked the same lonely roads as warriors like Yukimura, believing honor was found only at the edge of a blade. But an oath sworn over a dying friend—to build, not b",
+      "tokenType": "ERC721",
+      "featured": true,
+      "openSeaUrl": "https://opensea.io/assets/ethereum/0x307AF7d28AfEE82092aA95D35644898311CA5360/4136"
     },
     {
       "id": "0x4d7d2e237d64d1484660b55c0a4cc092fa5e6716_8194",
@@ -273,9 +305,25 @@
       "openSeaUrl": "https://opensea.io/assets/ethereum/0x524cAB2ec69124574082676e6F654a18df49A048/13384"
     },
     {
+      "id": "0xbd3531da5cf5857e7cfaa92426877b022e612cf8_16",
+      "wallet": "0x3ed0b065e6fd906ca20e4ebe080ea72c4325339a",
+      "walletShort": "0x3ed0…339a",
+      "name": "Pudgy Penguin #16",
+      "collection": "Pudgy Penguins",
+      "collectionSlug": "pudgypenguins",
+      "contract": "0xBd3531dA5CF5857e7CfAA92426877b022e612cf8",
+      "tokenId": "16",
+      "image": "images/0xbd3531da5cf5857e7cfaa92426877b022e612cf8_16.png",
+      "thumb": "images/thumb/0xbd3531da5cf5857e7cfaa92426877b022e612cf8_16.jpg",
+      "description": "A collection 8888 Cute Chubby Pudgy Penquins sliding around on the freezing ETH blockchain.",
+      "tokenType": "ERC721",
+      "featured": true,
+      "openSeaUrl": "https://opensea.io/assets/ethereum/0xBd3531dA5CF5857e7CfAA92426877b022e612cf8/16"
+    },
+    {
       "id": "0xbd3531da5cf5857e7cfaa92426877b022e612cf8_2883",
-      "wallet": "0x28f6acf1de13ccd96d5b01a1aaf9716f6c7be644",
-      "walletShort": "0x28f6…e644",
+      "wallet": "0x3ed0b065e6fd906ca20e4ebe080ea72c4325339a",
+      "walletShort": "0x3ed0…339a",
       "name": "Pudgy Penguin #2883",
       "collection": "Pudgy Penguins",
       "collectionSlug": "pudgypenguins",
@@ -290,8 +338,8 @@
     },
     {
       "id": "0xbd3531da5cf5857e7cfaa92426877b022e612cf8_4393",
-      "wallet": "0x28f6acf1de13ccd96d5b01a1aaf9716f6c7be644",
-      "walletShort": "0x28f6…e644",
+      "wallet": "0x3ed0b065e6fd906ca20e4ebe080ea72c4325339a",
+      "walletShort": "0x3ed0…339a",
       "name": "Pudgy Penguin #4393",
       "collection": "Pudgy Penguins",
       "collectionSlug": "pudgypenguins",
@@ -335,22 +383,6 @@
       "tokenType": "ERC721",
       "featured": true,
       "openSeaUrl": "https://opensea.io/assets/ethereum/0xBd3531dA5CF5857e7CfAA92426877b022e612cf8/7163"
-    },
-    {
-      "id": "0xbd3531da5cf5857e7cfaa92426877b022e612cf8_8605",
-      "wallet": "0x3ed0b065e6fd906ca20e4ebe080ea72c4325339a",
-      "walletShort": "0x3ed0…339a",
-      "name": "Pudgy Penguin #8605",
-      "collection": "Pudgy Penguins",
-      "collectionSlug": "pudgypenguins",
-      "contract": "0xBd3531dA5CF5857e7CfAA92426877b022e612cf8",
-      "tokenId": "8605",
-      "image": "images/0xbd3531da5cf5857e7cfaa92426877b022e612cf8_8605.png",
-      "thumb": "images/thumb/0xbd3531da5cf5857e7cfaa92426877b022e612cf8_8605.jpg",
-      "description": "A collection 8888 Cute Chubby Pudgy Penquins sliding around on the freezing ETH blockchain.",
-      "tokenType": "ERC721",
-      "featured": true,
-      "openSeaUrl": "https://opensea.io/assets/ethereum/0xBd3531dA5CF5857e7CfAA92426877b022e612cf8/8605"
     },
     {
       "id": "0xcbc978506a604036e2df13063103329ab5cda439_206",
@@ -625,6 +657,22 @@
       "openSeaUrl": "https://opensea.io/assets/ethereum/0xB8Ea78fcaCEf50d41375E44E6814ebbA36Bb33c4/118"
     },
     {
+      "id": "0xb8ea78fcacef50d41375e44e6814ebba36bb33c4_131",
+      "wallet": "0x3ed0b065e6fd906ca20e4ebe080ea72c4325339a",
+      "walletShort": "0x3ed0…339a",
+      "name": "Citizen of Vibetown #131",
+      "collection": "Good Vibes Club",
+      "collectionSlug": "good-vibes-club",
+      "contract": "0xB8Ea78fcaCEf50d41375E44E6814ebbA36Bb33c4",
+      "tokenId": "131",
+      "image": "images/0xb8ea78fcacef50d41375e44e6814ebba36bb33c4_131.jpg",
+      "thumb": "images/thumb/0xb8ea78fcacef50d41375e44e6814ebba36bb33c4_131.jpg",
+      "description": "Good Vibes Club is a high-end art focused IP created by award-winning animation studio Toast, in partnership with SuperRare. Our mission is to spread the best vibes in Web3 through content that makes you feel good.",
+      "tokenType": "ERC721",
+      "featured": false,
+      "openSeaUrl": "https://opensea.io/assets/ethereum/0xB8Ea78fcaCEf50d41375E44E6814ebbA36Bb33c4/131"
+    },
+    {
       "id": "0xb8ea78fcacef50d41375e44e6814ebba36bb33c4_284",
       "wallet": "0x3ed0b065e6fd906ca20e4ebe080ea72c4325339a",
       "walletShort": "0x3ed0…339a",
@@ -769,22 +817,6 @@
       "openSeaUrl": "https://opensea.io/assets/ethereum/0xB8Ea78fcaCEf50d41375E44E6814ebbA36Bb33c4/1333"
     },
     {
-      "id": "0xb8ea78fcacef50d41375e44e6814ebba36bb33c4_1504",
-      "wallet": "0x3ed0b065e6fd906ca20e4ebe080ea72c4325339a",
-      "walletShort": "0x3ed0…339a",
-      "name": "Citizen of Vibetown #1504",
-      "collection": "Good Vibes Club",
-      "collectionSlug": "good-vibes-club",
-      "contract": "0xB8Ea78fcaCEf50d41375E44E6814ebbA36Bb33c4",
-      "tokenId": "1504",
-      "image": "images/0xb8ea78fcacef50d41375e44e6814ebba36bb33c4_1504.jpg",
-      "thumb": "images/thumb/0xb8ea78fcacef50d41375e44e6814ebba36bb33c4_1504.jpg",
-      "description": "Good Vibes Club is a high-end art focused IP created by award-winning animation studio Toast, in partnership with SuperRare. Our mission is to spread the best vibes in Web3 through content that makes you feel good.",
-      "tokenType": "ERC721",
-      "featured": false,
-      "openSeaUrl": "https://opensea.io/assets/ethereum/0xB8Ea78fcaCEf50d41375E44E6814ebbA36Bb33c4/1504"
-    },
-    {
       "id": "0xb8ea78fcacef50d41375e44e6814ebba36bb33c4_1669",
       "wallet": "0x28f6acf1de13ccd96d5b01a1aaf9716f6c7be644",
       "walletShort": "0x28f6…e644",
@@ -799,22 +831,6 @@
       "tokenType": "ERC721",
       "featured": false,
       "openSeaUrl": "https://opensea.io/assets/ethereum/0xB8Ea78fcaCEf50d41375E44E6814ebbA36Bb33c4/1669"
-    },
-    {
-      "id": "0xb8ea78fcacef50d41375e44e6814ebba36bb33c4_2221",
-      "wallet": "0x3ed0b065e6fd906ca20e4ebe080ea72c4325339a",
-      "walletShort": "0x3ed0…339a",
-      "name": "Citizen of Vibetown #2221",
-      "collection": "Good Vibes Club",
-      "collectionSlug": "good-vibes-club",
-      "contract": "0xB8Ea78fcaCEf50d41375E44E6814ebbA36Bb33c4",
-      "tokenId": "2221",
-      "image": "images/0xb8ea78fcacef50d41375e44e6814ebba36bb33c4_2221.jpg",
-      "thumb": "images/thumb/0xb8ea78fcacef50d41375e44e6814ebba36bb33c4_2221.jpg",
-      "description": "Good Vibes Club is a high-end art focused IP created by award-winning animation studio Toast, in partnership with SuperRare. Our mission is to spread the best vibes in Web3 through content that makes you feel good.",
-      "tokenType": "ERC721",
-      "featured": false,
-      "openSeaUrl": "https://opensea.io/assets/ethereum/0xB8Ea78fcaCEf50d41375E44E6814ebbA36Bb33c4/2221"
     },
     {
       "id": "0xb8ea78fcacef50d41375e44e6814ebba36bb33c4_2381",
@@ -865,22 +881,6 @@
       "openSeaUrl": "https://opensea.io/assets/ethereum/0xB8Ea78fcaCEf50d41375E44E6814ebbA36Bb33c4/2694"
     },
     {
-      "id": "0xb8ea78fcacef50d41375e44e6814ebba36bb33c4_2825",
-      "wallet": "0x3ed0b065e6fd906ca20e4ebe080ea72c4325339a",
-      "walletShort": "0x3ed0…339a",
-      "name": "Citizen of Vibetown #2825",
-      "collection": "Good Vibes Club",
-      "collectionSlug": "good-vibes-club",
-      "contract": "0xB8Ea78fcaCEf50d41375E44E6814ebbA36Bb33c4",
-      "tokenId": "2825",
-      "image": "images/0xb8ea78fcacef50d41375e44e6814ebba36bb33c4_2825.jpg",
-      "thumb": "images/thumb/0xb8ea78fcacef50d41375e44e6814ebba36bb33c4_2825.jpg",
-      "description": "Good Vibes Club is a high-end art focused IP created by award-winning animation studio Toast, in partnership with SuperRare. Our mission is to spread the best vibes in Web3 through content that makes you feel good.",
-      "tokenType": "ERC721",
-      "featured": false,
-      "openSeaUrl": "https://opensea.io/assets/ethereum/0xB8Ea78fcaCEf50d41375E44E6814ebbA36Bb33c4/2825"
-    },
-    {
       "id": "0xb8ea78fcacef50d41375e44e6814ebba36bb33c4_2984",
       "wallet": "0x3ed0b065e6fd906ca20e4ebe080ea72c4325339a",
       "walletShort": "0x3ed0…339a",
@@ -911,6 +911,22 @@
       "tokenType": "ERC721",
       "featured": false,
       "openSeaUrl": "https://opensea.io/assets/ethereum/0xB8Ea78fcaCEf50d41375E44E6814ebbA36Bb33c4/3006"
+    },
+    {
+      "id": "0xb8ea78fcacef50d41375e44e6814ebba36bb33c4_3621",
+      "wallet": "0x3ed0b065e6fd906ca20e4ebe080ea72c4325339a",
+      "walletShort": "0x3ed0…339a",
+      "name": "Citizen of Vibetown #3621",
+      "collection": "Good Vibes Club",
+      "collectionSlug": "good-vibes-club",
+      "contract": "0xB8Ea78fcaCEf50d41375E44E6814ebbA36Bb33c4",
+      "tokenId": "3621",
+      "image": "images/0xb8ea78fcacef50d41375e44e6814ebba36bb33c4_3621.jpg",
+      "thumb": "images/thumb/0xb8ea78fcacef50d41375e44e6814ebba36bb33c4_3621.jpg",
+      "description": "Good Vibes Club is a high-end art focused IP created by award-winning animation studio Toast, in partnership with SuperRare. Our mission is to spread the best vibes in Web3 through content that makes you feel good.",
+      "tokenType": "ERC721",
+      "featured": false,
+      "openSeaUrl": "https://opensea.io/assets/ethereum/0xB8Ea78fcaCEf50d41375E44E6814ebbA36Bb33c4/3621"
     },
     {
       "id": "0xb8ea78fcacef50d41375e44e6814ebba36bb33c4_3816",
@@ -1009,20 +1025,20 @@
       "openSeaUrl": "https://opensea.io/assets/ethereum/0xB8Ea78fcaCEf50d41375E44E6814ebbA36Bb33c4/4441"
     },
     {
-      "id": "0xb8ea78fcacef50d41375e44e6814ebba36bb33c4_4547",
+      "id": "0xb8ea78fcacef50d41375e44e6814ebba36bb33c4_4672",
       "wallet": "0x3ed0b065e6fd906ca20e4ebe080ea72c4325339a",
       "walletShort": "0x3ed0…339a",
-      "name": "Citizen of Vibetown #4547",
+      "name": "Citizen of Vibetown #4672",
       "collection": "Good Vibes Club",
       "collectionSlug": "good-vibes-club",
       "contract": "0xB8Ea78fcaCEf50d41375E44E6814ebbA36Bb33c4",
-      "tokenId": "4547",
-      "image": "images/0xb8ea78fcacef50d41375e44e6814ebba36bb33c4_4547.jpg",
-      "thumb": "images/thumb/0xb8ea78fcacef50d41375e44e6814ebba36bb33c4_4547.jpg",
+      "tokenId": "4672",
+      "image": "images/0xb8ea78fcacef50d41375e44e6814ebba36bb33c4_4672.jpg",
+      "thumb": "images/thumb/0xb8ea78fcacef50d41375e44e6814ebba36bb33c4_4672.jpg",
       "description": "Good Vibes Club is a high-end art focused IP created by award-winning animation studio Toast, in partnership with SuperRare. Our mission is to spread the best vibes in Web3 through content that makes you feel good.",
       "tokenType": "ERC721",
       "featured": false,
-      "openSeaUrl": "https://opensea.io/assets/ethereum/0xB8Ea78fcaCEf50d41375E44E6814ebbA36Bb33c4/4547"
+      "openSeaUrl": "https://opensea.io/assets/ethereum/0xB8Ea78fcaCEf50d41375E44E6814ebbA36Bb33c4/4672"
     },
     {
       "id": "0xb8ea78fcacef50d41375e44e6814ebba36bb33c4_5167",
@@ -1039,38 +1055,6 @@
       "tokenType": "ERC721",
       "featured": false,
       "openSeaUrl": "https://opensea.io/assets/ethereum/0xB8Ea78fcaCEf50d41375E44E6814ebbA36Bb33c4/5167"
-    },
-    {
-      "id": "0xb8ea78fcacef50d41375e44e6814ebba36bb33c4_5254",
-      "wallet": "0x3ed0b065e6fd906ca20e4ebe080ea72c4325339a",
-      "walletShort": "0x3ed0…339a",
-      "name": "Citizen of Vibetown #5254",
-      "collection": "Good Vibes Club",
-      "collectionSlug": "good-vibes-club",
-      "contract": "0xB8Ea78fcaCEf50d41375E44E6814ebbA36Bb33c4",
-      "tokenId": "5254",
-      "image": "images/0xb8ea78fcacef50d41375e44e6814ebba36bb33c4_5254.jpg",
-      "thumb": "images/thumb/0xb8ea78fcacef50d41375e44e6814ebba36bb33c4_5254.jpg",
-      "description": "Good Vibes Club is a high-end art focused IP created by award-winning animation studio Toast, in partnership with SuperRare. Our mission is to spread the best vibes in Web3 through content that makes you feel good.",
-      "tokenType": "ERC721",
-      "featured": false,
-      "openSeaUrl": "https://opensea.io/assets/ethereum/0xB8Ea78fcaCEf50d41375E44E6814ebbA36Bb33c4/5254"
-    },
-    {
-      "id": "0xb8ea78fcacef50d41375e44e6814ebba36bb33c4_5304",
-      "wallet": "0x3ed0b065e6fd906ca20e4ebe080ea72c4325339a",
-      "walletShort": "0x3ed0…339a",
-      "name": "Citizen of Vibetown #5304",
-      "collection": "Good Vibes Club",
-      "collectionSlug": "good-vibes-club",
-      "contract": "0xB8Ea78fcaCEf50d41375E44E6814ebbA36Bb33c4",
-      "tokenId": "5304",
-      "image": "images/0xb8ea78fcacef50d41375e44e6814ebba36bb33c4_5304.jpg",
-      "thumb": "images/thumb/0xb8ea78fcacef50d41375e44e6814ebba36bb33c4_5304.jpg",
-      "description": "Good Vibes Club is a high-end art focused IP created by award-winning animation studio Toast, in partnership with SuperRare. Our mission is to spread the best vibes in Web3 through content that makes you feel good.",
-      "tokenType": "ERC721",
-      "featured": false,
-      "openSeaUrl": "https://opensea.io/assets/ethereum/0xB8Ea78fcaCEf50d41375E44E6814ebbA36Bb33c4/5304"
     },
     {
       "id": "0xb8ea78fcacef50d41375e44e6814ebba36bb33c4_5306",
@@ -1105,6 +1089,38 @@
       "openSeaUrl": "https://opensea.io/assets/ethereum/0xB8Ea78fcaCEf50d41375E44E6814ebbA36Bb33c4/5739"
     },
     {
+      "id": "0xb8ea78fcacef50d41375e44e6814ebba36bb33c4_5790",
+      "wallet": "0x3ed0b065e6fd906ca20e4ebe080ea72c4325339a",
+      "walletShort": "0x3ed0…339a",
+      "name": "Citizen of Vibetown #5790",
+      "collection": "Good Vibes Club",
+      "collectionSlug": "good-vibes-club",
+      "contract": "0xB8Ea78fcaCEf50d41375E44E6814ebbA36Bb33c4",
+      "tokenId": "5790",
+      "image": "images/0xb8ea78fcacef50d41375e44e6814ebba36bb33c4_5790.jpg",
+      "thumb": "images/thumb/0xb8ea78fcacef50d41375e44e6814ebba36bb33c4_5790.jpg",
+      "description": "Good Vibes Club is a high-end art focused IP created by award-winning animation studio Toast, in partnership with SuperRare. Our mission is to spread the best vibes in Web3 through content that makes you feel good.",
+      "tokenType": "ERC721",
+      "featured": false,
+      "openSeaUrl": "https://opensea.io/assets/ethereum/0xB8Ea78fcaCEf50d41375E44E6814ebbA36Bb33c4/5790"
+    },
+    {
+      "id": "0xb8ea78fcacef50d41375e44e6814ebba36bb33c4_5831",
+      "wallet": "0x3ed0b065e6fd906ca20e4ebe080ea72c4325339a",
+      "walletShort": "0x3ed0…339a",
+      "name": "Citizen of Vibetown #5831",
+      "collection": "Good Vibes Club",
+      "collectionSlug": "good-vibes-club",
+      "contract": "0xB8Ea78fcaCEf50d41375E44E6814ebbA36Bb33c4",
+      "tokenId": "5831",
+      "image": "images/0xb8ea78fcacef50d41375e44e6814ebba36bb33c4_5831.jpg",
+      "thumb": "images/thumb/0xb8ea78fcacef50d41375e44e6814ebba36bb33c4_5831.jpg",
+      "description": "Good Vibes Club is a high-end art focused IP created by award-winning animation studio Toast, in partnership with SuperRare. Our mission is to spread the best vibes in Web3 through content that makes you feel good.",
+      "tokenType": "ERC721",
+      "featured": false,
+      "openSeaUrl": "https://opensea.io/assets/ethereum/0xB8Ea78fcaCEf50d41375E44E6814ebbA36Bb33c4/5831"
+    },
+    {
       "id": "0xb8ea78fcacef50d41375e44e6814ebba36bb33c4_5884",
       "wallet": "0x28f6acf1de13ccd96d5b01a1aaf9716f6c7be644",
       "walletShort": "0x28f6…e644",
@@ -1119,38 +1135,6 @@
       "tokenType": "ERC721",
       "featured": false,
       "openSeaUrl": "https://opensea.io/assets/ethereum/0xB8Ea78fcaCEf50d41375E44E6814ebbA36Bb33c4/5884"
-    },
-    {
-      "id": "0xb8ea78fcacef50d41375e44e6814ebba36bb33c4_5900",
-      "wallet": "0x3ed0b065e6fd906ca20e4ebe080ea72c4325339a",
-      "walletShort": "0x3ed0…339a",
-      "name": "Citizen of Vibetown #5900",
-      "collection": "Good Vibes Club",
-      "collectionSlug": "good-vibes-club",
-      "contract": "0xB8Ea78fcaCEf50d41375E44E6814ebbA36Bb33c4",
-      "tokenId": "5900",
-      "image": "images/0xb8ea78fcacef50d41375e44e6814ebba36bb33c4_5900.jpg",
-      "thumb": "images/thumb/0xb8ea78fcacef50d41375e44e6814ebba36bb33c4_5900.jpg",
-      "description": "Good Vibes Club is a high-end art focused IP created by award-winning animation studio Toast, in partnership with SuperRare. Our mission is to spread the best vibes in Web3 through content that makes you feel good.",
-      "tokenType": "ERC721",
-      "featured": false,
-      "openSeaUrl": "https://opensea.io/assets/ethereum/0xB8Ea78fcaCEf50d41375E44E6814ebbA36Bb33c4/5900"
-    },
-    {
-      "id": "0xb8ea78fcacef50d41375e44e6814ebba36bb33c4_5993",
-      "wallet": "0x3ed0b065e6fd906ca20e4ebe080ea72c4325339a",
-      "walletShort": "0x3ed0…339a",
-      "name": "Good Vibes Club #5993",
-      "collection": "Good Vibes Club",
-      "collectionSlug": "good-vibes-club",
-      "contract": "0xB8Ea78fcaCEf50d41375E44E6814ebbA36Bb33c4",
-      "tokenId": "5993",
-      "image": "images/0xb8ea78fcacef50d41375e44e6814ebba36bb33c4_5993.jpg",
-      "thumb": "images/thumb/0xb8ea78fcacef50d41375e44e6814ebba36bb33c4_5993.jpg",
-      "description": "Good Vibes Club is a high-end art focused IP created by award-winning animation studio Toast, in partnership with SuperRare. Our mission is to spread the best vibes in Web3 through content that makes you feel good.",
-      "tokenType": "ERC721",
-      "featured": false,
-      "openSeaUrl": "https://opensea.io/assets/ethereum/0xB8Ea78fcaCEf50d41375E44E6814ebbA36Bb33c4/5993"
     },
     {
       "id": "0xb8ea78fcacef50d41375e44e6814ebba36bb33c4_6040",
@@ -1215,6 +1199,22 @@
       "tokenType": "ERC721",
       "featured": false,
       "openSeaUrl": "https://opensea.io/assets/ethereum/0xB8Ea78fcaCEf50d41375E44E6814ebbA36Bb33c4/6420"
+    },
+    {
+      "id": "0xb8ea78fcacef50d41375e44e6814ebba36bb33c4_6507",
+      "wallet": "0x3ed0b065e6fd906ca20e4ebe080ea72c4325339a",
+      "walletShort": "0x3ed0…339a",
+      "name": "Citizen of Vibetown #6507",
+      "collection": "Good Vibes Club",
+      "collectionSlug": "good-vibes-club",
+      "contract": "0xB8Ea78fcaCEf50d41375E44E6814ebbA36Bb33c4",
+      "tokenId": "6507",
+      "image": "images/0xb8ea78fcacef50d41375e44e6814ebba36bb33c4_6507.jpg",
+      "thumb": "images/thumb/0xb8ea78fcacef50d41375e44e6814ebba36bb33c4_6507.jpg",
+      "description": "Good Vibes Club is a high-end art focused IP created by award-winning animation studio Toast, in partnership with SuperRare. Our mission is to spread the best vibes in Web3 through content that makes you feel good.",
+      "tokenType": "ERC721",
+      "featured": false,
+      "openSeaUrl": "https://opensea.io/assets/ethereum/0xB8Ea78fcaCEf50d41375E44E6814ebbA36Bb33c4/6507"
     },
     {
       "id": "0x0b0f6bc78ea9fb88dd58fdfe4c03f0c78721f649_815",
